@@ -1,0 +1,70 @@
+# Dev installation artifacts (Zed may create these)
+*.wasm
+*.dylib
+*.so
+*.dll
+
+# Logs
+*.log
+
+# Common build directories
+build/
+out/
+target/
+dist/
+debug/
+release/
+
+# Node bindings for tree-sitter grammars
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Python build outputs (tree-sitter-python bindings, etc.)
+__pycache__/
+*.pyc
+*.pyd
+*.pyo
+*.egg-info/
+.venv/
+venv/
+
+# Rust build directories (grammar or extension builds)
+Cargo.lock
+*.rlib
+*.rmeta
+
+# C/C++ binding artifacts
+*.o
+*.a
+*.so
+*.dylib
+*.dll
+
+# CMake & Makefile outputs
+CMakeFiles/
+CMakeCache.txt
+cmake_install.cmake
+Makefile
+*.cmake
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Windows
+Thumbs.db
+ehthumbs.db
+
+# Linux/Unix
+*~
+
+# JetBrains / VSCode
+.idea/
+.vscode/
+*.code-workspace
+
+# Prevent accidental committing of submodule build outputs
+grammars/

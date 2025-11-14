@@ -1,0 +1,4 @@
+name = "RTTM"
+grammar = "rttm"
+path_suffixes = ["rttm"]
+line_comments = [";; "]

@@ -1,0 +1,12 @@
+id = "rttm"
+name = "RTTM"
+version = "0.0.1"
+description = "Rich Transcription Time Marked Language Extension"
+schema_version = 1
+authors = ["Maksim Panfilov <maks@panf.me>"]
+
+repository = "https://github.com/mxpanf/zed-rttm"
+
+[grammars.rttm]
+repository = "https://github.com/mxpanf/tree-sitter-rttm"
+rev = "4e949dd435a4b84142704651b31dbad223ea119d"
